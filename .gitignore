@@ -1,0 +1,30 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bookstore
+bookstore.exe
+
+# Build folders
+/bin/
+/build/
+
+# Logs
+*.log
+
+# Environment files
+.env
+*.env
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Go Modules cache (optional)
+vendor/
